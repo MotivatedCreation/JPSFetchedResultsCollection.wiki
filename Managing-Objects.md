@@ -3,7 +3,7 @@ Fetch objects from Core Data the same way as a **NSFetchedResultsController**.
 ```
 fetchedResultsContainer.performFetch()
 ```
-
+--
 #### Obtaining Objects
 Obtain objects from a section the same way as a **NSFetchedResultsController**.
 ```
@@ -17,7 +17,7 @@ fetchedResultsContainer.objectAtIndexPath(indexPath)
 let managedObject = ...
 fetchedResultsContainer.indexPathForObject(managedObject)
 ```
-
+--
 #### Obtaining Number of Objects per Section
 ```
 let section = 0
