@@ -1,5 +1,3 @@
-### Managing Objects
-
 #### Fetching Objects
 Fetch objects from Core Data the same way as a **NSFetchedResultsController**.
 ```
