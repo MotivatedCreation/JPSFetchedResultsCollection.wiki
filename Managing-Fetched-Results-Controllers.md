@@ -22,7 +22,7 @@ fetchedResultsContainer.insertFetchedResultsControllerAtIndex(aFetchedResultsCon
 ```
 
 #### Replacing Fetched Results Controllers
-Replace NSFetchedResultsControllers when you want to change specific or all sections for an entity.
+Replace **NSFetchedResultsControllers** when you want to change specific or all sections for an entity.
 ```
 let index = 0
 let withFetchedResultsController = ...
@@ -40,7 +40,7 @@ fetchedResultsContainer.performFetch()
 ```
 
 #### Removing Fetched Results Controllers
-Remove NSFetchedResultsControllers when you want to remove specific or all sections for an entity.
+Remove **NSFetchedResultsControllers** when you want to remove specific or all sections for an entity.
 ```
 let aFetchedResultsController = ...
 fetchedResultsContainer.removeFetchedResultsController(aFetchedResultsController)
