@@ -1,5 +1,3 @@
-### Managing Fetched Results Controllers
-
 #### Obtaining Fetched Results Controllers
 ```
 let aFetchedResultsController = ...
