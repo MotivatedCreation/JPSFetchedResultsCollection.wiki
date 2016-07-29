@@ -1,13 +1,13 @@
 ### Managing Objects
 
 #### Fetching Objects
-Fetch objects from Core Data the same way as a NSFetchedResultsController.
+Fetch objects from Core Data the same way as a **NSFetchedResultsController**.
 ```
 fetchedResultsContainer.performFetch()
 ```
 
 #### Obtaining Objects
-Obtain objects from a section the same way as a NSFetchedResultsController.
+Obtain objects from a section the same way as a **NSFetchedResultsController**.
 ```
 let indexPath = NSIndexPath(...)
 fetchedResultsContainer.objectAtIndexPath(indexPath)
