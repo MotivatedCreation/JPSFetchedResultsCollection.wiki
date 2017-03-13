@@ -6,6 +6,8 @@
 
 **Inherits From**&nbsp;&nbsp;&nbsp;&nbsp;NSObject
 
+**Conforms To**&nbsp;&nbsp;&nbsp;&nbsp;NSMutableCopying
+
 --
 
 ###Type Properties
