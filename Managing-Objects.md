@@ -1,6 +1,6 @@
 # Managing Collection Items
 
-##JPSActiveCollection
+##JPSFetchedResultsCollection
 
 ###Relationships
 
