@@ -8,6 +8,108 @@
 
 --
 
+###Type Properties
+
+####emptyFetchedResultsControllerIndexes
+&nbsp;&nbsp;&nbsp;&nbsp;An index set containing the indexes of empty sections.
+
+####Declaration
+```swift
+var emptyFetchedResultsControllerIndexes: NSIndexSet? { get }
+```
+
+<br />
+
+####fetchedResultsControllers
+&nbsp;&nbsp;&nbsp;&nbsp;An array containing all of the fetched results controllers.
+
+####Declaration
+```swift
+var fetchedResultsControllers: [NSFetchedResultsController<NSFetchRequestResult>] { get }
+```
+
+<br />
+
+####delegate
+&nbsp;&nbsp;&nbsp;&nbsp;The object that is notified whenever the fetched results change.
+
+####Declaration
+```swift
+weak var delegate: JPSFetchedResultsCollectionDelegate? { get set }
+```
+
+<br />
+
+####fetchedObjects
+&nbsp;&nbsp;&nbsp;&nbsp;An array containing all of the fetched objects.
+
+####Declaration
+```swift
+var fetchedObjects: [AnyObject] { get }
+```
+
+<br />
+
+####sections
+&nbsp;&nbsp;&nbsp;&nbsp;An array containing all of the sections.
+
+####Declaration
+```swift
+var sections: [NSFetchedResultsSectionInfo] { get }
+```
+
+<br />
+
+####fetchRequests
+&nbsp;&nbsp;&nbsp;&nbsp;An array containing all of the fetch requests.
+
+####Declaration
+```swift
+var fetchRequests: [NSFetchRequest<NSFetchRequestResult>] { get }
+```
+
+<br />
+
+####managedObjectContexts
+&nbsp;&nbsp;&nbsp;&nbsp;An array containing all of the managed object contexts.
+
+####Declaration
+```swift
+var managedObjectContexts: [NSManagedObjectContext] { get }
+```
+
+<br />
+
+####sectionNameKeyPaths
+&nbsp;&nbsp;&nbsp;&nbsp;An array containing all of the section name key paths.
+
+####Declaration
+```swift
+var sectionNameKeyPaths: [String]? { get }
+```
+
+<br />
+
+####cacheNames
+&nbsp;&nbsp;&nbsp;&nbsp;An array containing all of the cache names.
+
+####Declaration
+```swift
+var cacheNames: [String]? { get }
+```
+
+<br />
+
+####sectionIndexTitles
+&nbsp;&nbsp;&nbsp;&nbsp;An array containing all of the section index titles.
+
+####Declaration
+```swift
+var sectionIndexTitles: [String] { get }
+```
+
+--
+
 ###Initializers
 
 ####init(fetchedResultsControllers:emptySectionIndexes:)
