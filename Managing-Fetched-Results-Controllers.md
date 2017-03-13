@@ -1,52 +1,69 @@
-### Obtaining Fetched Results Controllers
-```
-let aFetchedResultsController = ...
-let index = fetchedResultsContainer.indexOfFetchedResultsController(aFetchedResultsController)
-```
+# Managing Fetched Results Controllers
 
-**OR**
+##JPSFetchedResultsCollection
 
-```
-let index = 0
-let aFetchedResultsController = fetchedResultsContainer.fetchedResultsControllerAtIndex(index)
-```
+###Relationships
+
+**Inherits From**&nbsp;&nbsp;&nbsp;&nbsp;NSObject
+
 --
-### Inserting Fetched Results Controllers
 
-```
-let index = 0
-let aFetchedResultsController = ...
-fetchedResultsContainer.insertFetchedResultsControllerAtIndex(aFetchedResultsController, atIndex: index)
-```
---
-### Replacing Fetched Results Controllers
-Replace **NSFetchedResultsControllers** when you want to change specific or all sections for an entity.
-```
-let index = 0
-let withFetchedResultsController = ...
-fetchedResultsContainer.replaceFetchedResultsControllerAtIndex(index, withFetchedResultsController: withFetchedResultsController)
-fetchedResultsContainer.performFetch()
+###Methods
+
+####performFetch()
+
+Executes the receiver's fetch request.
+
+####Declaration
+```swift
+func performFetch() throws
 ```
 
-**OR**
+####Parameters
 
-```
-let aFetchedResultsController = ...
-let withFetchedResultsController = ...
-fetchedResultsContainer.replaceFetchedResultsController(aFetchedResultsController, withFetchedResultsController: withFetchedResultsController)
-fetchedResultsContainer.performFetch()
-```
---
-### Removing Fetched Results Controllers
-Remove **NSFetchedResultsControllers** when you want to remove specific or all sections for an entity.
-```
-let aFetchedResultsController = ...
-fetchedResultsContainer.removeFetchedResultsController(aFetchedResultsController)
+#####error
+&nbsp;&nbsp;&nbsp;&nbsp;If the fetch is not successful, upon return contains an error object that describes the problem.
+
+####Return Value
+
+true if the fetch executed successfully, otherwise false.
+
+<br />
+
+####fetchedResultsController(for:)
+
+Finds the fetched results controller containing the specified section.
+
+####Declaration
+```swift
+func fetchedResultsController(for sectionIndex: Int) -> NSFetchedResultsController<NSFetchRequestResult>?
 ```
 
-**OR**
+####Parameters
 
+#####sectionIndex
+&nbsp;&nbsp;&nbsp;&nbsp;The index of the section.
+
+####Return Value
+
+The fetched results controller containing the specified section, if it exists.
+
+<br />
+
+####fetchedResultsController(for:)
+
+Finds the fetched results controller containing the specified section.
+
+####Declaration
+```swift
+func fetchedResultsController(for sectionIndex: Int) -> NSFetchedResultsController<NSFetchRequestResult>?
 ```
-let index = 0
-fetchedResultsContainer.removeFetchedResultsControllerAtIndex(index)
-```
+
+####Parameters
+
+#####sectionIndex
+&nbsp;&nbsp;&nbsp;&nbsp;The index of the section.
+
+####Return Value
+
+The fetched results controller containing the specified section, if it exists.
