@@ -1,7 +1,7 @@
-Allocate an instance of the **JPSFetchedResultsContainer** using either **NSFetchedResultsControllers** or **NSFetchRequests**. The order of the **NSFetchedResultsControllers** or **NSFetchRequests** in the array determines the order of the entity sections.
+Allocate an instance of the **JPSFetchedResultsCollection** using either **NSFetchedResultsControllers** or **NSFetchRequests**. The order of the **NSFetchedResultsControllers** or **NSFetchRequests** in the array determines the order of the entity sections.
 
 ```
-let fetchedResultsContainer = JPSFetchedResultsContainer(fetchedResultsControllers: [...], managedObjectContext: context)
+let fetchedResultsContainer = JPSFetchedResultsCollection(fetchedResultsControllers: [...], managedObjectContext: context)
 fetchedResultsController.delegate = self
 ```
 
